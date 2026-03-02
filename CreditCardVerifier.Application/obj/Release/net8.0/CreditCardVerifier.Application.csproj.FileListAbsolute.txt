@@ -1,0 +1,15 @@
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Application\bin\Release\net8.0\CreditCardVerifier.Application.deps.json
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Application\bin\Release\net8.0\CreditCardVerifier.Application.dll
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Application\bin\Release\net8.0\CreditCardVerifier.Application.pdb
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Application\bin\Release\net8.0\CreditCardVerifier.Domain.dll
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Application\bin\Release\net8.0\CreditCardVerifier.Domain.pdb
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Application\obj\Release\net8.0\CreditCardVerifier.Application.csproj.AssemblyReference.cache
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Application\obj\Release\net8.0\CreditCardVerifier.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Application\obj\Release\net8.0\CreditCardVerifier.Application.AssemblyInfoInputs.cache
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Application\obj\Release\net8.0\CreditCardVerifier.Application.AssemblyInfo.cs
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Application\obj\Release\net8.0\CreditCardVerifier.Application.csproj.CoreCompileInputs.cache
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Application\obj\Release\net8.0\CreditCardVerifier.Application.csproj.CopyComplete
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Application\obj\Release\net8.0\CreditCardVerifier.Application.dll
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Application\obj\Release\net8.0\refint\CreditCardVerifier.Application.dll
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Application\obj\Release\net8.0\CreditCardVerifier.Application.pdb
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Application\obj\Release\net8.0\ref\CreditCardVerifier.Application.dll

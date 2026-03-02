@@ -1,0 +1,17 @@
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Infrastructure\bin\Debug\net8.0\CreditCardVerifier.Infrastructure.deps.json
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Infrastructure\bin\Debug\net8.0\CreditCardVerifier.Infrastructure.dll
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Infrastructure\bin\Debug\net8.0\CreditCardVerifier.Infrastructure.pdb
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Infrastructure\bin\Debug\net8.0\CreditCardVerifier.Application.dll
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Infrastructure\bin\Debug\net8.0\CreditCardVerifier.Domain.dll
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Infrastructure\bin\Debug\net8.0\CreditCardVerifier.Application.pdb
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Infrastructure\bin\Debug\net8.0\CreditCardVerifier.Domain.pdb
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Infrastructure\obj\Debug\net8.0\CreditCardVerifier.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Infrastructure\obj\Debug\net8.0\CreditCardVerifier.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Infrastructure\obj\Debug\net8.0\CreditCardVerifier.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Infrastructure\obj\Debug\net8.0\CreditCardVerifier.Infrastructure.AssemblyInfo.cs
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Infrastructure\obj\Debug\net8.0\CreditCardVerifier.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Infrastructure\obj\Debug\net8.0\CreditCardVerifier.Infrastructure.csproj.CopyComplete
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Infrastructure\obj\Debug\net8.0\CreditCardVerifier.Infrastructure.dll
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Infrastructure\obj\Debug\net8.0\refint\CreditCardVerifier.Infrastructure.dll
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Infrastructure\obj\Debug\net8.0\CreditCardVerifier.Infrastructure.pdb
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Infrastructure\obj\Debug\net8.0\ref\CreditCardVerifier.Infrastructure.dll

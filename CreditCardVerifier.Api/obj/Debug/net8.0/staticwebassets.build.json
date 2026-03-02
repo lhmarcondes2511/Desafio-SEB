@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "fRFPYuRVSaFNZPLNuDJe5FPRhz6UTrNKJYJcRRxQSUU=",
+  "Source": "CreditCardVerifier.Api",
+  "BasePath": "_content/CreditCardVerifier.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

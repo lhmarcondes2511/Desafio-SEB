@@ -1,0 +1,11 @@
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Domain\bin\Release\net8.0\CreditCardVerifier.Domain.deps.json
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Domain\bin\Release\net8.0\CreditCardVerifier.Domain.dll
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Domain\bin\Release\net8.0\CreditCardVerifier.Domain.pdb
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Domain\obj\Release\net8.0\CreditCardVerifier.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Domain\obj\Release\net8.0\CreditCardVerifier.Domain.AssemblyInfoInputs.cache
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Domain\obj\Release\net8.0\CreditCardVerifier.Domain.AssemblyInfo.cs
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Domain\obj\Release\net8.0\CreditCardVerifier.Domain.csproj.CoreCompileInputs.cache
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Domain\obj\Release\net8.0\CreditCardVerifier.Domain.dll
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Domain\obj\Release\net8.0\refint\CreditCardVerifier.Domain.dll
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Domain\obj\Release\net8.0\CreditCardVerifier.Domain.pdb
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Domain\obj\Release\net8.0\ref\CreditCardVerifier.Domain.dll
