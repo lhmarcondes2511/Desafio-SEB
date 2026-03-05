@@ -11,6 +11,7 @@ public sealed class CardsDbContext : DbContext
     }
 
     public DbSet<CardRegistration> Cards => Set<CardRegistration>();
+    public DbSet<CardRegistrationAudit> CardRegistrationAudits => Set<CardRegistrationAudit>();
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
@@ -41,6 +42,26 @@ public sealed class CardsDbContext : DbContext
                 .IsRequired();
 
             entity.Property(x => x.CreatedAt)
+                .IsRequired();
+        });
+
+        modelBuilder.Entity<CardRegistrationAudit>(entity =>
+        {
+            entity.ToTable("CardRegistrationAudits");
+            entity.HasKey(x => x.Id);
+
+            entity.Property(x => x.CardId)
+                .IsRequired();
+
+            entity.Property(x => x.FullName)
+                .HasMaxLength(200)
+                .IsRequired();
+
+            entity.Property(x => x.Brand)
+                .HasConversion<int>()
+                .IsRequired();
+
+            entity.Property(x => x.RegisteredAt)
                 .IsRequired();
         });
 

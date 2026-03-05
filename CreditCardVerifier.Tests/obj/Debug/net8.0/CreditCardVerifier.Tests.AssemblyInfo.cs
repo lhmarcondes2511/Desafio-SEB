@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CreditCardVerifier.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+277efeb585b3d9a951aa08ec8330c952a81b8154")]
 [assembly: System.Reflection.AssemblyProductAttribute("CreditCardVerifier.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CreditCardVerifier.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

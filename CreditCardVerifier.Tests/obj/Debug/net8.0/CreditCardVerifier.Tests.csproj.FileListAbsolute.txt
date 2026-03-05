@@ -104,3 +104,4 @@ C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Tests
 C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Tests\obj\Debug\net8.0\CreditCardVerifier.Tests.pdb
 C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Tests\obj\Debug\net8.0\CreditCardVerifier.Tests.genruntimeconfig.cache
 C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Tests\obj\Debug\net8.0\ref\CreditCardVerifier.Tests.dll
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Tests\obj\Debug\net8.0\CreditCardVerifier.Tests.sourcelink.json

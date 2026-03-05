@@ -11,7 +11,7 @@ builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
 builder.Services.AddMediatR(cfg => cfg.RegisterServicesFromAssemblyContaining<RegisterCardCommand>());
-builder.Services.AddScoped<IValidator<RegisterCardCommand>, RegisterCardCommandValidator>();
+builder.Services.AddValidatorsFromAssemblyContaining<RegisterCardCommand>();
 
 builder.Services.AddInfrastructure(builder.Configuration);
 builder.Services.AddHostedService<DatabaseInitializerHostedService>();

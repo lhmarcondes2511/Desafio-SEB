@@ -9,3 +9,4 @@ C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Domai
 C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Domain\obj\Debug\net8.0\refint\CreditCardVerifier.Domain.dll
 C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Domain\obj\Debug\net8.0\CreditCardVerifier.Domain.pdb
 C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Domain\obj\Debug\net8.0\ref\CreditCardVerifier.Domain.dll
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Domain\obj\Debug\net8.0\CreditCardVerifier.Domain.sourcelink.json

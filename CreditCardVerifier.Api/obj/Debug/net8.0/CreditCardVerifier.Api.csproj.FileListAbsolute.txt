@@ -81,3 +81,5 @@ C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Api\b
 C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Api\bin\Debug\net8.0\MassTransit.Abstractions.dll
 C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Api\bin\Debug\net8.0\MassTransit.RabbitMqTransport.dll
 C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Api\bin\Debug\net8.0\RabbitMQ.Client.dll
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Api\bin\Debug\net8.0\FluentValidation.DependencyInjectionExtensions.dll
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Api\obj\Debug\net8.0\CreditCardVerifier.Api.sourcelink.json

@@ -13,3 +13,4 @@ C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Appli
 C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Application\obj\Debug\net8.0\refint\CreditCardVerifier.Application.dll
 C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Application\obj\Debug\net8.0\CreditCardVerifier.Application.pdb
 C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Application\obj\Debug\net8.0\ref\CreditCardVerifier.Application.dll
+C:\Users\lucas\OneDrive\Documentos\projetos\Desafio-SEB\CreditCardVerifier.Application\obj\Debug\net8.0\CreditCardVerifier.Application.sourcelink.json

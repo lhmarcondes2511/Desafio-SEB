@@ -1,12 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "OVWBgl8j+EEF2QCnB0IyE9JP5FZy5fe/SyXUSVMjkOcaSCLasEaFy/MsoXPH5YO0vUDu7FZmywI6ajNRqIMzyA==",
+  "dgSpecHash": "GEnzlTxBspWCHNBQmILlaroZEZJf48s3Racp5QLECPTmBw60x+6vXYv3xp0KmBsZrjC5kiRyjSSMHMQRt0yLzw==",
   "success": true,
   "projectFilePath": "C:\\Users\\lucas\\OneDrive\\Documentos\\projetos\\Desafio-SEB\\CreditCardVerifier.Api\\CreditCardVerifier.Api.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\lucas\\.nuget\\packages\\azure.core\\1.25.0\\azure.core.1.25.0.nupkg.sha512",
     "C:\\Users\\lucas\\.nuget\\packages\\azure.identity\\1.7.0\\azure.identity.1.7.0.nupkg.sha512",
-    "C:\\Users\\lucas\\.nuget\\packages\\fluentvalidation\\11.9.0\\fluentvalidation.11.9.0.nupkg.sha512",
+    "C:\\Users\\lucas\\.nuget\\packages\\fluentvalidation\\12.1.1\\fluentvalidation.12.1.1.nupkg.sha512",
+    "C:\\Users\\lucas\\.nuget\\packages\\fluentvalidation.dependencyinjectionextensions\\12.1.1\\fluentvalidation.dependencyinjectionextensions.12.1.1.nupkg.sha512",
     "C:\\Users\\lucas\\.nuget\\packages\\masstransit\\8.1.3\\masstransit.8.1.3.nupkg.sha512",
     "C:\\Users\\lucas\\.nuget\\packages\\masstransit.abstractions\\8.1.3\\masstransit.abstractions.8.1.3.nupkg.sha512",
     "C:\\Users\\lucas\\.nuget\\packages\\masstransit.rabbitmq\\8.1.3\\masstransit.rabbitmq.8.1.3.nupkg.sha512",
